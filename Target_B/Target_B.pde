@@ -1,0 +1,14 @@
+size(200,200);
+background(90,170,245);
+fill(140,90,40);
+noStroke();
+rect(0,140,200,60);
+fill(70,180,70);
+noStroke();
+rect(0,140,200,20);
+fill(90,170,245);
+stroke(255,200,0);
+strokeWeight(6);
+ellipse(40,100,40,40);
+ellipse(100,60,40,40);
+ellipse(160,100,40,40);
